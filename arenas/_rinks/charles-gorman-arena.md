@@ -12,15 +12,20 @@
 name: Charles Gorman Arena
 city: Saint John
 address: 80 University Ave
-arena_stream: Unknown
+arena_stream: None
 arena_stream_link:
-cell_bell_telus: Unknown
+cell_bell_telus: OK
 cell_rogers: Unknown
-wifi: Unknown
-captive_portal: Unknown
+wifi: No
+captive_portal: N/A
 blocks_streaming: Unknown
-ethernet: Unknown
+ethernet: No
 ethernet_location:
 best_camera_spot:
-last_updated: 2026-10-30
+last_updated: 2026-11-29
 ---
+
+Added by joshtracey · Nov 29, 2026
+{: .tip-by}
+
+LTE seemed to work well, with my 5G turned off
