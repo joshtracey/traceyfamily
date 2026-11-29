@@ -12,9 +12,9 @@
 name: W.C. O'Neill Arena
 city: St. Andrews
 address: 24 Reed Ave
-arena_stream: Unknown
+arena_stream: None
 arena_stream_link:
-cell_bell_telus: Unknown
+cell_bell_telus: OK
 cell_rogers: Unknown
 wifi: Unknown
 captive_portal: Unknown
@@ -22,5 +22,10 @@ blocks_streaming: Unknown
 ethernet: Unknown
 ethernet_location:
 best_camera_spot:
-last_updated: 2026-10-30
+last_updated: 2026-11-29
 ---
+
+Added by joshtracey · Nov 29, 2026
+{: .tip-by}
+
+There is an Ethernet at centre ice but you’ll need a ladder to reach it. There is a wifi but I don’t know the password
