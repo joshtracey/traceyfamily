@@ -14,7 +14,7 @@ city: St. Andrews
 address: 24 Reed Ave
 arena_stream: None
 arena_stream_link:
-cell_bell_telus: OK
+cell_bell_telus: Poor
 cell_rogers: Unknown
 wifi: Unknown
 captive_portal: Unknown
