@@ -12,15 +12,15 @@
 name: Tantramar Veterans Memorial Civic Centre
 city: Sackville
 address:
-arena_stream: Unknown
+arena_stream: None
 arena_stream_link:
-cell_bell_telus: Unknown
+cell_bell_telus: Poor
 cell_rogers: Unknown
-wifi: Unknown
-captive_portal: Unknown
-blocks_streaming: Unknown
-ethernet: Unknown
-ethernet_location:
+wifi: Yes
+captive_portal: No
+blocks_streaming: Yes
+ethernet: Yes
+ethernet_location: centre ice on blue steel beam, just above eye level
 best_camera_spot:
-last_updated: 2026-10-30
+last_updated: 2026-12-04
 ---
