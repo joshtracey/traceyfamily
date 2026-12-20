@@ -12,15 +12,15 @@
 name: River Valley Community Centre
 city: Grand Bay-Westfield
 address: 749 River Valley Dr
-arena_stream: Unknown
+arena_stream: None
 arena_stream_link:
-cell_bell_telus: Unknown
+cell_bell_telus: OK
 cell_rogers: Unknown
-wifi: Unknown
-captive_portal: Unknown
+wifi: Yes
+captive_portal: Yes
 blocks_streaming: Unknown
-ethernet: Unknown
-ethernet_location:
+ethernet: Yes
+ethernet_location: centre ice on pillar
 best_camera_spot:
-last_updated: 2026-10-30
+last_updated: 2026-12-20
 ---
