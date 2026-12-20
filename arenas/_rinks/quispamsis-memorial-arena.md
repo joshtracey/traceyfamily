@@ -12,15 +12,15 @@
 name: Quispamsis Memorial Arena
 city: Quispamsis
 address: 350 Hampton Rd
-arena_stream: Unknown
+arena_stream: None
 arena_stream_link:
-cell_bell_telus: Unknown
+cell_bell_telus: OK
 cell_rogers: Unknown
-wifi: Unknown
+wifi: No
 captive_portal: Unknown
 blocks_streaming: Unknown
 ethernet: Unknown
 ethernet_location:
 best_camera_spot:
-last_updated: 2026-10-30
+last_updated: 2026-12-20
 ---
