@@ -1,9 +1,10 @@
 // Offline support for /concussion/ only. Network first, so content updates win;
 // falls back to the saved copy when the signal is slow or gone.
 // Bump CACHE when the list of files changes.
-const CACHE = 'concussion-v1';
+const CACHE = 'concussion-v2';
 const FILES = [
   '/concussion/',
+  '/concussion/fr/',
   '/concussion/sideline/',
   '/concussion/sideline/manifest.webmanifest',
   '/concussion/sideline/icon-180.png',
