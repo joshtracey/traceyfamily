@@ -156,6 +156,15 @@
 
     .card-cta svg { flex-shrink: 0; }
 
+    /* Card with two links: the first covers the whole card, the second sits on top */
+    .card-two { position: relative; }
+    .card-links { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 16px; margin-top: 8px; }
+    .card-links .card-cta { margin-top: 0; min-height: 48px; text-decoration: none; }
+    .card-main::after { content: ""; position: absolute; inset: 0; }
+    .card-second { position: relative; z-index: 1; }
+    .card-second:hover { text-decoration: underline; }
+    .card-links .card-cta:focus-visible { outline: 3px solid var(--white); outline-offset: 2px; }
+
     /* Coming soon card */
     .card.soon {
       opacity: 0.5;
@@ -229,18 +238,24 @@
   </a>
 
   <!-- Concussion Guide -->
-  <a class="card" href="/concussion/">
+  <div class="card card-two">
     <div class="card-stripe red"></div>
     <div class="card-body">
       <div class="card-icon">🩺</div>
       <div class="card-title">Concussion Guide</div>
       <div class="card-desc">What to do after a head hit, and the steps back to school and sport.</div>
-      <div class="card-cta">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
-        Open Guide
+      <div class="card-links">
+        <a class="card-cta card-main" href="/concussion/">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+          Open Guide
+        </a>
+        <a class="card-cta card-second" href="/concussion/sideline/">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+          Sideline Assessment
+        </a>
       </div>
     </div>
-  </a>
+  </div>
 
   <!-- SJ Snipers -->
   <a class="card" href="https://snipers.traceyfamily.ca/" target="_blank" rel="noopener">

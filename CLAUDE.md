@@ -45,7 +45,7 @@ When changing the forms:
 
 ## Concussion pages
 
-- `/concussion/` is the family guide, linked from the landing page. `/concussion/sideline/` is Josh's own tap-through aid. It is unlisted (`noindex`, no links to it from other pages) but not private.
+- `/concussion/` is the family guide, linked from the landing page. `/concussion/sideline/` is Josh's own tap-through aid. The landing page's Concussion Guide card links to it on the right, at Josh's request. It is `noindex`, and the family guide doesn't link to it.
 - Both are plain HTML with no front matter, so Jekyll copies them untouched.
 - `concussion/sw.js` makes both work offline once the sideline page has been opened. It is scoped to `/concussion/` and must never touch `/arenas`. Bump `CACHE` when its file list changes.
 
