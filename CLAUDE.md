@@ -45,20 +45,10 @@ When changing the forms:
 
 ## Concussion pages
 
-- `/concussion/` is the family guide, linked from the landing page. `/concussion/sideline/` is Josh's own tap-through aid. The landing page's Concussion Guide card links to it on the right, at Josh's request. It is `noindex`, and the family guide doesn't link to it.
-- `/concussion/fr/` is the French family guide. Change both languages together, and keep the language links at the top of each. The sideline page is English only.
-- All are plain HTML with no front matter, so Jekyll copies them untouched.
-- `concussion/sw.js` makes them work offline once the sideline page has been opened. It is scoped to `/concussion/` and must never touch `/arenas`. Bump `CACHE` when its file list changes.
+The concussion pages live on the clinic site: `https://harbourhealth.ca/concussion/` (family guide, with French at `fr/`) and `https://harbourhealth.ca/concussion/sideline/` (Josh's sideline aid). Edit them in the clinic's repository, not here.
 
-Rules for these pages:
-- Clinical content comes from the Canadian Guideline on Concussion in Sport (2nd ed., 2024), Hockey Canada's 2025 protocol, Trauma NB's 2024 return-to-school and return-to-sport strategies, SCAT6, Child SCAT6 and CRT6. Don't change it without Josh's approval. When he approves a change, update the version and "Sources checked" date.
-- Never say "cleared", "safe" or "no concussion". The best result is "No suspicion found".
-- Unsure counts as yes. Unanswered never counts as no.
-- Facial injury alone is a prompt to look closer, not a reason to remove (Josh, December 2026).
-- Collect nothing: no names, free text, storage, cookies, analytics or answers in URLs.
-- Don't rebuild SCAT6 or Child SCAT6 as a form, since digital reformatting needs BMJ's written consent. Link to the PDFs.
-- Link to Hockey Canada's, Trauma NB's and Parachute's documents, don't rehost them. No Hockey Canada, Trauma NB or Parachute logos.
-- Hockey Canada's protocol says school needs no medical clearance (school sport does), though its Communication Tool can be read otherwise. The page follows the protocol.
+- The landing page's Concussion Guide card links to both. Keep the Sideline Assessment link: the clinic site deliberately doesn't link to that page.
+- The files in `concussion/` here only redirect old links. Keep `concussion/sw.js`, which clears the old offline copy from phones.
 
 ## Checking a change
 
